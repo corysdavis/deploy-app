@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/deploy-app/static/css/main.0c3da492.css",
+    "main.js": "/deploy-app/static/js/main.73349eec.js",
+    "index.html": "/deploy-app/index.html",
+    "main.0c3da492.css.map": "/deploy-app/static/css/main.0c3da492.css.map",
+    "main.73349eec.js.map": "/deploy-app/static/js/main.73349eec.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c3da492.css",
+    "static/js/main.73349eec.js"
+  ]
+}
